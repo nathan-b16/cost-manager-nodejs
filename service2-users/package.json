@@ -1,0 +1,25 @@
+{
+  "name": "cost-manager-service2-users",
+  "version": "1.0.0",
+  "description": "Cost Manager - Service 2: Users microservice",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest --runInBand --forceExit"
+  },
+  "dependencies": {
+    "dotenv": "16.4.5",
+    "express": "4.19.2",
+    "mongoose": "8.4.1",
+    "pino": "9.2.0",
+    "pino-http": "10.2.0"
+  },
+  "devDependencies": {
+    "jest": "29.7.0",
+    "supertest": "7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/**/*.test.js"]
+  }
+}

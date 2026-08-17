@@ -1,0 +1,16 @@
+{
+  "name": "cost-manager",
+  "version": "1.0.0",
+  "description": "Cost Manager RESTful Web Services - 4 microservices",
+  "scripts": {
+    "install:all": "cd service1-logs && npm install && cd ../service2-users && npm install && cd ../service3-costs && npm install && cd ../service4-about && npm install",
+    "start:s1": "cd service1-logs && npm start",
+    "start:s2": "cd service2-users && npm start",
+    "start:s3": "cd service3-costs && npm start",
+    "start:s4": "cd service4-about && npm start",
+    "test:s1": "cd service1-logs && npm test",
+    "test:s2": "cd service2-users && npm test",
+    "test:s3": "cd service3-costs && npm test",
+    "test:s4": "cd service4-about && npm test"
+  }
+}
